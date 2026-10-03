@@ -1,12 +1,14 @@
 import { Component, OnInit } from '@angular/core';
-import { ExpenseTableComponent } from '../../components/expense-table/expense-table.component';
+import { CommonModule } from '@angular/common';
+
+import { forkJoin } from 'rxjs';
+
 import { Expense } from '../../core/models/expense.model';
 import { Category } from '../../core/models/category.model';
-import { forkJoin } from 'rxjs';
 import { ExpenseService } from '../../core/services/expense.service';
 import { CategoriesService } from '../../core/services/categories.service';
 import { TooltipDirective } from '../../core/directives/tooltip/tooltip.directive';
-import { CommonModule } from '@angular/common';
+import { ExpenseTableComponent } from '../../components/expense-table/expense-table.component';
 
 @Component({
   selector: 'app-dashboard',

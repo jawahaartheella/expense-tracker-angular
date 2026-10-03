@@ -1,6 +1,7 @@
 .table-container {
     border-color: rgba(0, 0, 0, 0.175) !important;
-    margin: 30px 120px;
+    margin: 30px auto;
+    max-width: 1320px;
 }
 
 .title-cell {
@@ -29,4 +30,10 @@
 
 .pointer-events-none {
     pointer-events: none;
+}
+
+.text-truncate {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }

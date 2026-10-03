@@ -18,3 +18,7 @@
 .bi-x-circle-fill:hover {
     color: blue !important;
 }
+
+.container {
+    padding: 0;
+}

@@ -1,3 +1,45 @@
 .recent-expenses-list {
     height: 198px;
 }
+
+.container {
+    padding: 0;
+}
+
+.dashboard-header {
+    background-image: url(../../../../public/dashboard-header-image.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: top;
+    width: 100%;
+    aspect-ratio: 6/1;
+    margin-bottom: 16px;
+}
+
+.calendar-container {
+    padding-left: 92px;
+    padding-top: 62px;
+}
+
+.calendar-month {
+    color: white;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+.calendar-year {
+    font-weight: 500;
+    padding-top: 10px;
+}
+
+.greeting-container {
+    padding-top: 46px;
+}
+
+.greeting-context {
+    margin-bottom: 6px;
+}
+
+.greeting-end {
+    font-size: 12px;
+}
